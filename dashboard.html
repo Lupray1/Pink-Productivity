@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | Pink Productivity</title>
+
+
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="icon" href="bunny.png">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+
+<body>
+
+
+
+<div class="dashboard-container">
+
+
+
+    <!-- Header -->
+
+    <header class="header">
+
+
+        <div>
+
+            <h1>
+                Hello 🌸
+            </h1>
+
+            <p id="todayDate">
+                Loading date...
+            </p>
+
+        </div>
+
+
+        <button class="back-btn" onclick="goBack()">
+
+            ←
+
+        </button>
+
+
+    </header>
+
+
+
+
+
+    <!-- Progress Section -->
+
+
+    <section class="progress-card">
+
+
+        <div class="progress-title">
+
+            <h2>
+                Today's Progress ✨
+            </h2>
+
+
+            <span id="progressText">
+                0%
+            </span>
+
+
+        </div>
+
+
+
+        <div class="progress-bar">
+
+
+            <div 
+            class="progress"
+            id="progress">
+
+            </div>
+
+
+        </div>
+
+
+    </section>
+
+
+
+
+
+    <!-- Add Task -->
+
+
+    <section class="add-card">
+
+
+        <input 
+        type="text"
+        id="taskInput"
+        placeholder="Write a new task...">
+
+
+        <select id="category">
+
+
+            <option value="Study">
+                📚 Study
+            </option>
+
+
+            <option value="Work">
+                💻 Work
+            </option>
+
+
+            <option value="Personal">
+                🌸 Personal
+            </option>
+
+
+        </select>
+
+
+
+
+        <button id="addTask">
+
+            + Add Task
+
+        </button>
+
+
+    </section>
+
+
+
+
+
+
+
+    <!-- Tasks -->
+
+
+    <section class="tasks-section">
+
+
+        <h2>
+            My Tasks 📝
+        </h2>
+
+
+
+        <div id="taskList">
+
+
+            <!-- Tasks appear here -->
+
+
+        </div>
+
+
+
+    </section>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<script src="js/storage.js"></script>
+
+<script src="js/date.js"></script>
+
+<script src="js/progress.js"></script>
+
+<script src="js/dashboard.js"></script>
+
+
+</body>
+
+
+</html>

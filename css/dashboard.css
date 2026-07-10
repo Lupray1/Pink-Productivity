@@ -1,0 +1,652 @@
+/* ==========================
+   Dashboard Style
+   Pink Productivity
+========================== */
+
+
+* {
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+
+body {
+
+
+    min-height:100vh;
+
+    font-family:'Baloo 2',cursive;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #ffd6ec,
+        #eadbff,
+        #ffc1df
+    );
+
+
+    padding:30px;
+
+
+}
+
+
+
+/* Container */
+
+
+.dashboard-container {
+
+
+    max-width:1000px;
+
+    margin:auto;
+
+
+    animation:show .8s ease;
+
+
+}
+
+
+
+@keyframes show {
+
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+
+
+/* Header */
+
+
+.header {
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+.header h1 {
+
+
+    color:#9b4de3;
+
+    font-size:45px;
+
+
+}
+
+
+
+.header p {
+
+
+    color:#805080;
+
+    font-size:20px;
+
+
+}
+
+
+
+
+.back-btn {
+
+
+    width:55px;
+
+    height:55px;
+
+
+    border:none;
+
+
+    border-radius:50%;
+
+
+    background:white;
+
+
+    color:#b45cff;
+
+
+    font-size:30px;
+
+
+    cursor:pointer;
+
+
+    box-shadow:
+
+    0 10px 25px rgba(0,0,0,.1);
+
+
+}
+
+
+
+
+
+/* Cards */
+
+
+.progress-card,
+.add-card {
+
+
+    background:
+
+    rgba(255,255,255,.65);
+
+
+    backdrop-filter:blur(15px);
+
+
+    border-radius:30px;
+
+
+    padding:25px;
+
+
+    margin-bottom:25px;
+
+
+    box-shadow:
+
+    0 15px 40px rgba(155,77,227,.15);
+
+
+
+}
+
+
+
+
+
+h2 {
+
+
+    color:#9b4de3;
+
+    font-size:28px;
+
+}
+
+
+
+
+
+/* Progress */
+
+
+.progress-title {
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+
+}
+
+
+
+#progressText {
+
+
+    background:#ff8fcf;
+
+    color:white;
+
+
+    padding:8px 18px;
+
+
+    border-radius:30px;
+
+
+}
+
+
+
+
+.progress-bar {
+
+
+    width:100%;
+
+
+    height:20px;
+
+
+    background:#f1d6ff;
+
+
+    border-radius:50px;
+
+
+    overflow:hidden;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+.progress {
+
+
+    height:100%;
+
+
+    width:0%;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #d86cff,
+        #ff8fcf
+    );
+
+
+    border-radius:50px;
+
+
+    transition:.5s;
+
+
+}
+
+
+
+
+
+/* Add Task */
+
+
+.add-card {
+
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+
+}
+
+
+
+input, select {
+
+
+    flex:1;
+
+
+    min-width:200px;
+
+
+    padding:15px 20px;
+
+
+    border:none;
+
+
+    outline:none;
+
+
+    border-radius:30px;
+
+
+    background:white;
+
+
+    font-family:'Baloo 2';
+
+
+    font-size:17px;
+
+
+}
+
+
+
+.add-card button {
+
+
+    border:none;
+
+
+    padding:15px 30px;
+
+
+    border-radius:30px;
+
+
+    background:
+
+    linear-gradient(
+        90deg,
+        #d86cff,
+        #ff8fcf
+    );
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-family:'Baloo 2';
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+/* Tasks */
+
+
+.tasks-section {
+
+
+    background:
+
+    rgba(255,255,255,.5);
+
+
+    padding:25px;
+
+
+    border-radius:30px;
+
+
+}
+
+
+
+#taskList {
+
+
+    margin-top:20px;
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+
+}
+
+
+
+
+
+/* Task Card */
+
+
+.task {
+
+
+    background:white;
+
+
+    padding:20px;
+
+
+    border-radius:25px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:space-between;
+
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.08);
+
+
+    animation:task .4s ease;
+
+
+}
+
+
+
+@keyframes task {
+
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.9);
+
+    }
+
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+
+
+
+.task-info {
+
+
+    display:flex;
+
+    flex-direction:column;
+
+
+}
+
+
+
+.task-title {
+
+
+    color:#7540a8;
+
+
+    font-size:22px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+.task-category {
+
+
+    color:#ff79bd;
+
+    font-size:15px;
+
+
+}
+
+
+
+
+.task-actions button {
+
+
+    width:40px;
+
+    height:40px;
+
+
+    border-radius:50%;
+
+
+    border:none;
+
+
+    margin-left:5px;
+
+
+    cursor:pointer;
+
+
+    color:white;
+
+
+}
+
+
+
+.complete {
+
+
+    background:#8bd450;
+
+}
+
+
+
+.edit {
+
+
+    background:#b45cff;
+
+}
+
+
+
+.delete {
+
+
+    background:#ff6b9d;
+
+}
+
+
+
+
+
+.completed .task-title {
+
+
+    text-decoration:line-through;
+
+
+    opacity:.5;
+
+
+}
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:700px){
+
+
+body{
+
+    padding:15px;
+
+}
+
+
+.header h1{
+
+    font-size:32px;
+
+}
+
+
+
+.task {
+
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+.add-card button{
+
+
+    width:100%;
+
+}
+
+
+}
